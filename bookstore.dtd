@@ -1,0 +1,7 @@
+<!ELEMENT bookstore (book*)>
+<!ELEMENT book (title, author, price, genre?, publish_date?)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT author (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ELEMENT genre (#PCDATA)>
+<!ELEMENT publish_date (#PCDATA)>
